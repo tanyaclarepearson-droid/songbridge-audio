@@ -37,4 +37,27 @@ Over time, this creates a shared rhythm for how learning is entered, sustained, 
 ## Audio
 
 Add your audio files to:
+/assets/audio/
+
+Using these filenames:
+
+- `we-begin-here.mp3`  
+- `not-yet-still-here.mp3`  
+- `we-come-back.mp3`  
+
+---
+
+## Live use
+
+This page is designed to be used in real classrooms.
+
+QR codes can link directly to each section:
+
+- `#begin`
+- `#stay`
+- `#return`
+
+---
+
+SongBridge • Songs for Learning & Belonging
 
